@@ -1,0 +1,20 @@
+# ОС / редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js (если ставите инструменты для локального запуска/деплоя)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Прочее
+*.log
+.env
+.env.*
