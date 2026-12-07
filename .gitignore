@@ -1,3 +1,7 @@
+# Локальный файл счётчика Яндекс.Метрики (не публикуется в репозитории).
+# Шаблон лежит рядом: assets/js/metrika.example.js
+assets/js/metrika.js
+
 # ОС / редакторы
 .DS_Store
 Thumbs.db
