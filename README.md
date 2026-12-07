@@ -30,8 +30,6 @@ gas-from-extraction-to-kitchen/
 
 ## Яндекс.Метрика
 
-Код счётчика вынесен из `index.html` в отдельный файл `assets/js/metrika.js`, и этот файл **не коммитится** (добавлен в `.gitignore`), чтобы код счётчика не попадал в публичный репозиторий. Вместо него в репозитории лежит шаблон `assets/js/metrika.example.js`.
-
 После клонирования репозитория на новой машине:
 
 ```bash
@@ -94,7 +92,7 @@ docker run --rm -p 8080:80 -v "$PWD":/usr/share/nginx/html:ro nginx:alpine
 Склонировать и запустить на другой машине:
 
 ```bash
-git clone <URL-вашего-репозитория>
+git clone https://github.com/RinGo586/gas-v-ballonchike
 cd gas-from-extraction-to-kitchen
 cp assets/js/metrika.example.js assets/js/metrika.js   # если нужен счётчик
 python3 -m http.server 8000
@@ -116,6 +114,8 @@ git push -u origin feature/my-changes
 
 - **GitHub Pages**: Settings → Pages → ветка `main`, корень репозитория;
 - **Netlify / Vercel**: перетащить папку проекта или подключить репозиторий — настройка сборки не нужна.
+
+На данный момент сайт опубликован https://gaz-v-ballonchike.htmlkin.ru/
 
 ## Технологии
 
