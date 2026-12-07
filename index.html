@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Газ в баллончике: от добычи до кухни — студенческий проект</title>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114194567', 'ym');
+
+    ym(114194567, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114194567" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta name="description" content="Подробное описание полного пути природного газа: от месторождения и добычи до газовой плиты на кухне. Студенческий проект.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- ============ НАВИГАЦИЯ ============ -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="logo">
+      <span class="logo__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2c2 4 6 6 6 11a6 6 0 0 1-12 0c0-5 4-7 6-11z"/>
+        </svg>
+      </span>
+      Газ в баллончике: от добычи до кухни
+    </a>
+    <nav class="nav__links">
+      <a href="#about">О газе</a>
+      <a href="#extraction">Добыча</a>
+      <a href="#transport">Транспорт</a>
+      <a href="#storage">Хранение</a>
+      <a href="#distribution">Распределение</a>
+      <a href="#safety">Безопасность</a>
+      <a href="#ecology">Экология</a>
+      <a href="#conclusion">Выводы</a>
+      <a href="#sources">Источники</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__inner">
+    <div class="hero__text reveal">
+      <div class="hero__badge"><span class="dot"></span> Студенческий проект · ТЭК · Природный газ</div>
+      <h1>Газ в баллончике: <span class="grad">от добычи<br>до кухни</span></h1>
+      <p class="hero__lead">Полный путь природного газа — от геологической разведки и буровой скважины до голубого пламени на вашей плите. Подробно, с цифрами, схемами и техническими деталями о том, как работает одна из крупнейших энергетических отраслей мира.</p>
+      <div class="hero__cta">
+        <a href="#journey" class="btn btn--primary">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Смотреть схему пути
+        </a>
+        <a href="#about" class="btn btn--ghost">Начать чтение</a>
+      </div>
+    </div>
+    <div class="hero__visual reveal" data-d="2">
+      <svg viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="flame" cx="50%" cy="65%">
+            <stop offset="0%" stop-color="#ffd166"/>
+            <stop offset="50%" stop-color="#ff7a18"/>
+            <stop offset="100%" stop-color="#1d9bf0" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7dd3fc"/>
+            <stop offset="100%" stop-color="#1d9bf0"/>
+          </linearGradient>
+          <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3b557a"/>
+            <stop offset="100%" stop-color="#0f2547"/>
+          </linearGradient>
+        </defs>
+        <!-- земля -->
+        <ellipse cx="230" cy="320" rx="200" ry="40" fill="url(#earth)" opacity="0.7"/>
+        <rect x="30" y="320" width="400" height="120" fill="url(#earth)" opacity="0.5"/>
+        <!-- слои земли -->
+        <line x1="30" y1="340" x2="430" y2="340" stroke="#7dd3fc" stroke-opacity="0.15" stroke-width="1"/>
+        <line x1="30" y1="370" x2="430" y2="370" stroke="#7dd3fc" stroke-opacity="0.15" stroke-width="1"/>
+        <line x1="30" y1="400" x2="430" y2="400" stroke="#7dd3fc" stroke-opacity="0.15" stroke-width="1"/>
+        <!-- газовое месторождение -->
+        <g opacity="0.9">
+          <circle cx="230" cy="400" r="6" fill="#7dd3fc"/>
+          <circle cx="200" cy="395" r="4" fill="#7dd3fc"/>
+          <circle cx="260" cy="402" r="5" fill="#7dd3fc"/>
+          <circle cx="180" cy="410" r="3" fill="#7dd3fc"/>
+          <circle cx="280" cy="408" r="4" fill="#7dd3fc"/>
+          <circle cx="220" cy="415" r="3" fill="#7dd3fc"/>
+        </g>
+        <!-- буровая вышка -->
+        <g stroke="#7dd3fc" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M210 320 L230 200 L250 320 Z"/>
+          <path d="M218 280 L242 280 M214 300 L246 300 M222 260 L238 260"/>
+          <line x1="230" y1="200" x2="230" y2="180"/>
+          <rect x="220" y="180" width="20" height="6" fill="#7dd3fc"/>
+          <line x1="230" y1="320" x2="230" y2="395" stroke-dasharray="3 3"/>
+        </g>
+        <!-- труба -->
+        <path d="M250 320 Q330 320 330 250 Q330 180 410 180" stroke="url(#pipe)" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M250 320 Q330 320 330 250 Q330 180 410 180" stroke="#0a1530" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="6 6" opacity="0.5"/>
+        <!-- плита с пламенем -->
+        <g transform="translate(380,160)">
+          <rect x="0" y="20" width="50" height="35" rx="4" fill="#7dd3fc" opacity="0.85"/>
+          <rect x="6" y="14" width="38" height="8" rx="2" fill="#1d9bf0"/>
+          <circle cx="15" cy="22" r="3" fill="#0a1530"/>
+          <circle cx="35" cy="22" r="3" fill="#0a1530"/>
+          <!-- пламя -->
+          <path d="M25 18 C18 8 28 -2 25 -12 C32 -4 35 6 32 14 C36 8 38 4 38 -2 C40 8 36 18 25 18 Z" fill="url(#flame)"/>
+        </g>
+        <!-- подписи -->
+        <text x="230" y="445" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">месторождение</text>
+        <text x="230" y="195" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">вышка</text>
+        <text x="405" y="225" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">плита</text>
+      </svg>
+    </div>
+  </div>
+  <div class="hero__scroll">
+    <div class="mouse"></div>
+    Прокрутите вниз
+  </div>
+</section>
+
+<!-- ============ СХЕМА ПУТИ ============ -->
+<section class="section journey" id="journey">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+      </div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Обзор</div>
+        <h2>Полный путь газа — от скважины до кухни</h2>
+        <p class="section__lead">Прежде чем перейти к подробностям, посмотрите на инфографику: она показывает всю цепочку от геологической разведки до голубого пламени на вашей плите. Каждый этап ниже рассмотрен детально.</p>
+      </div>
+    </div>
+    <div class="journey__wrap reveal" data-d="1">
+      <svg class="journey__svg" viewBox="0 0 1100 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#1d9bf0"/>
+            <stop offset="50%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#ff7a18"/>
+          </linearGradient>
+          <linearGradient id="node-grad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0e1d42"/>
+            <stop offset="100%" stop-color="#122752"/>
+          </linearGradient>
+        </defs>
+        <!-- главная линия -->
+        <path d="M80 140 Q 200 60 320 140 Q 440 220 560 140 Q 680 60 800 140 Q 920 220 1020 140" stroke="url(#line-grad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <!-- пунктир-поток -->
+        <path d="M80 140 Q 200 60 320 140 Q 440 220 560 140 Q 680 60 800 140 Q 920 220 1020 140" stroke="#7dd3fc" stroke-width="1.5" fill="none" stroke-dasharray="5 8" opacity="0.6">
+          <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.4s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- узлы -->
+        <g font-family="sans-serif" text-anchor="middle">
+          <!-- 1 -->
+          <circle cx="80" cy="140" r="26" fill="url(#node-grad)" stroke="#1d9bf0" stroke-width="2"/>
+          <text x="80" y="146" fill="#7dd3fc" font-size="16" font-weight="700">1</text>
+          <text x="80" y="195" fill="#e8eefc" font-size="12" font-weight="600">Разведка</text>
+          <text x="80" y="212" fill="#9fb3d8" font-size="10">сейсморазведка,</text>
+          <text x="80" y="225" fill="#9fb3d8" font-size="10">бурение</text>
+          <!-- 2 -->
+          <circle cx="240" cy="100" r="26" fill="url(#node-grad)" stroke="#1d9bf0" stroke-width="2"/>
+          <text x="240" y="106" fill="#7dd3fc" font-size="16" font-weight="700">2</text>
+          <text x="240" y="60" fill="#e8eefc" font-size="12" font-weight="600">Добыча</text>
+          <text x="240" y="45" fill="#9fb3d8" font-size="10">скважины,</text>
+          <text x="240" y="32" fill="#9fb3d8" font-size="10">платформы</text>
+          <!-- 3 -->
+          <circle cx="400" cy="140" r="26" fill="url(#node-grad)" stroke="#38bdf8" stroke-width="2"/>
+          <text x="400" y="146" fill="#7dd3fc" font-size="16" font-weight="700">3</text>
+          <text x="400" y="195" fill="#e8eefc" font-size="12" font-weight="600">Подготовка</text>
+          <text x="400" y="212" fill="#9fb3d8" font-size="10">осушка,</text>
+          <text x="400" y="225" fill="#9fb3d8" font-size="10">очистка</text>
+          <!-- 4 -->
+          <circle cx="560" cy="140" r="26" fill="url(#node-grad)" stroke="#38bdf8" stroke-width="2"/>
+          <text x="560" y="146" fill="#7dd3fc" font-size="16" font-weight="700">4</text>
+          <text x="560" y="95" fill="#e8eefc" font-size="12" font-weight="600">Транспорт</text>
+          <text x="560" y="80" fill="#9fb3d8" font-size="10">газопроводы,</text>
+          <text x="560" y="67" fill="#9fb3d8" font-size="10">СПГ</text>
+          <!-- 5 -->
+          <circle cx="720" cy="100" r="26" fill="url(#node-grad)" stroke="#7dd3fc" stroke-width="2"/>
+          <text x="720" y="106" fill="#7dd3fc" font-size="16" font-weight="700">5</text>
+          <text x="720" y="60" fill="#e8eefc" font-size="12" font-weight="600">Хранение</text>
+          <text x="720" y="45" fill="#9fb3d8" font-size="10">ПХГ,</text>
+          <text x="720" y="32" fill="#9fb3d8" font-size="10">резервирование</text>
+          <!-- 6 -->
+          <circle cx="880" cy="140" r="26" fill="url(#node-grad)" stroke="#ffb347" stroke-width="2"/>
+          <text x="880" y="146" fill="#ffb347" font-size="16" font-weight="700">6</text>
+          <text x="880" y="195" fill="#e8eefc" font-size="12" font-weight="600">Распределение</text>
+          <text x="880" y="212" fill="#9fb3d8" font-size="10">ГРС → ГРП</text>
+          <text x="880" y="225" fill="#9fb3d8" font-size="10">→ дом</text>
+          <!-- 7 -->
+          <circle cx="1020" cy="140" r="26" fill="url(#node-grad)" stroke="#ff7a18" stroke-width="2"/>
+          <text x="1020" y="146" fill="#ffb347" font-size="16" font-weight="700">7</text>
+          <text x="1020" y="95" fill="#e8eefc" font-size="12" font-weight="600">Потребитель</text>
+          <text x="1020" y="80" fill="#9fb3d8" font-size="10">плита,</text>
+          <text x="1020" y="67" fill="#9fb3d8" font-size="10">котел</text>
+        </g>
+      </svg>
+      <div class="journey__legend">
+        <span><span class="dot" style="background:#1d9bf0"></span>Разведка и добыча</span>
+        <span><span class="dot" style="background:#38bdf8"></span>Подготовка и транспорт</span>
+        <span><span class="dot" style="background:#7dd3fc"></span>Хранение</span>
+        <span><span class="dot" style="background:#ffb347"></span>Распределение и потребитель</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1. ЧТО ТАКОЕ ГАЗ ============ -->
+<section class="section" id="about">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">01</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 1 · Введение</div>
+        <h2>Что такое природный газ</h2>
+        <p class="section__lead">Состав, происхождение и история использования одного из важнейших энергоресурсов планеты.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p><strong>Природный газ</strong> — это полезное ископаемое, представляющее собой смесь горючих газов, образовавшихся в недрах Земли при анаэробном разложении органических веществ. В отличие от нефти и угля, газ не имеет ни цвета, ни запаха в своём естественном состоянии — характерный «запах газа», который мы знаем, придаётся ему искусственно на этапе распределения.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+          <p>Основу природного газа составляет <strong>метан (CH₄)</strong> — от 70 до 98 % объёма в зависимости от месторождения. Кроме того, в составе присутствуют тяжёлые углеводороды: <strong>этан, пропан, бутан</strong>, а также не горючие примеси — углекислый газ, азот, сероводород и гелий. Газ с высоким содержанием сероводорода называют «кислым», и его обязательно очищают перед подачей в трубопровод.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a><a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BD" target="_blank" rel="noopener" title="Источник 2">[2]</a></p>
+
+          <h3>Как образуется газ</h3>
+          <p>Газ формируется миллионы лет из останков морских организмов — планктона, водорослей, микроорганизмов — которые оседали на дне древних морей. Под слоем осадков, при температуре 80–200 °C и давлении в сотни атмосфер, органическое вещество проходит стадию термокатализации и превращается сначала в нефть, а при более высоких температурах — в метан. Так возникают <strong>газоконденсатные</strong> и чисто <strong>газовые</strong> месторождения.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+          <h3>Где залегает</h3>
+          <p>Газ скапливается в пористых горных породах — песчаниках, известняках, — перекрытых непроницаемыми слоями глины или соли. Глубина залегания варьируется от 700 метров до 6 и более километров. Крупнейшие разведанные запасы газа в мире сосредоточены в <strong>России, Иране, Катаре, Туркмении и США</strong>. На территории России эксплуатируются такие гигантские месторождения, как <strong>Уренгойское, Ямбургское, Бованенковское и Штокмановское</strong>.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D0%B5%D0%BD%D0%B3%D0%BE%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5_%D0%BC%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener" title="Источник 3">[3]</a><a class="cite" href="https://www.gazprom.ru/projects/urengoyskoye" target="_blank" rel="noopener" title="Источник 4">[4]</a></p>
+
+          <h3>Краткая история</h3>
+          <ul>
+            <li><strong>~500 г. до н. э.</strong> — в Китае газ из соляных скважин использовали для выпаривания соли, подавая его по бамбуковым трубам.</li>
+            <li><strong>1785 г.</strong> — в Великобритании газ впервые применили для освещения.</li>
+            <li><strong>1821 г.</strong> — в США (штат Нью-Йорк) пробурена первая коммерческая газовая скважина.</li>
+            <li><strong>1946–1956 гг.</strong> — в СССР открыты уникальные месторождения в Западной Сибири, началось строительство магистральных газопроводов.</li>
+            <li><strong>XXI век</strong> — стремительное развитие СПГ-технологий, газ становится глобальным товаром.</li>
+          </ul>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 280" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="molecule" cx="50%" cy="50%">
+                <stop offset="0%" stop-color="#7dd3fc"/>
+                <stop offset="100%" stop-color="#1d9bf0"/>
+              </radialGradient>
+            </defs>
+            <!-- молекула метана CH4 -->
+            <g transform="translate(150,140)">
+              <line x1="0" y1="0" x2="0" y2="-60" stroke="#7dd3fc" stroke-width="3"/>
+              <line x1="0" y1="0" x2="55" y2="35" stroke="#7dd3fc" stroke-width="3"/>
+              <line x1="0" y1="0" x2="-55" y2="35" stroke="#7dd3fc" stroke-width="3"/>
+              <line x1="0" y1="0" x2="0" y2="60" stroke="#7dd3fc" stroke-width="3"/>
+              <circle cx="0" cy="0" r="32" fill="url(#molecule)"/>
+              <text x="0" y="6" text-anchor="middle" fill="#fff" font-size="20" font-weight="700" font-family="sans-serif">C</text>
+              <circle cx="0" cy="-60" r="20" fill="#ff7a18"/>
+              <text x="0" y="-54" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="sans-serif">H</text>
+              <circle cx="55" cy="35" r="20" fill="#ff7a18"/>
+              <text x="55" y="41" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="sans-serif">H</text>
+              <circle cx="-55" cy="35" r="20" fill="#ff7a18"/>
+              <text x="-55" y="41" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="sans-serif">H</text>
+              <circle cx="0" cy="60" r="20" fill="#ff7a18"/>
+              <text x="0" y="66" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="sans-serif">H</text>
+            </g>
+            <text x="150" y="265" text-anchor="middle" fill="#9fb3d8" font-size="13" font-family="sans-serif">Молекула метана CH₄</text>
+          </svg>
+          <div class="illustration__caption">Метан — простейший углеводород и основа природного газа</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">70–98%</div><div class="fact__label">содержание метана в природном газе</div></div>
+        <div class="fact"><div class="fact__num">~200 млн лет</div><div class="fact__label">средний возраст газовых залежей</div></div>
+        <div class="fact"><div class="fact__num">до 6 км</div><div class="fact__label">глубина залегания промышленных залежей</div></div>
+        <div class="fact"><div class="fact__num">~24%</div><div class="fact__label">доля газа в мировом энергобалансе</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. ДОБЫЧА ============ -->
+<section class="section" id="extraction">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">02</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 2 · Добыча</div>
+        <h2>Как добывают природный газ</h2>
+        <p class="section__lead">От геологической разведки до устья скважины: технологии бурения, морские платформы и подготовка газа на месторождении.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>Добыча газа начинается задолго до появления первой скважины. Сначала геологи проводят <strong>разведочные работы</strong>: изучают строение земной коры с помощью сейсморазведки. На границах пород с разной плотностью отражаются упругие волны, и по картине отражений геофизики «видят» перспективные ловушки, где мог скопиться газ. Только после подтверждения запасов бурением начинается промышленная разработка.<a class="cite" href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener" title="Источник 6">[6]</a></p>
+
+          <h3>Бурение скважин</h3>
+          <p>Газ извлекают через <strong>буровые скважины</strong>, которые проходят вглубь на 1–6 километров. Современное бурение — это не просто вертикальный ствол: широко применяются <strong>наклонно-направленные и горизонтальные скважины</strong>, которые позволяют из одной точки на поверхности «обойти» значительный объём пласта. Это особенно важно при разработке шельфовых месторождений и в условиях вечной мерзлоты Ямала.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B0" target="_blank" rel="noopener" title="Источник 5">[5]</a></p>
+
+          <p>Бурильная колонна на конце несёт <strong>долото</strong>, разрушающее породу, а циркулирующий буровой раствор вымывает шлам на поверхность и удерживает пластовое давление. После достижения продуктивного горизонта скважину обсаживают стальной колонной труб и цементируют — это изолирует пласты и защищает грунтовые воды. На устье устанавливают <strong>фонтанную арматуру</strong> — систему задвижек и клапанов, управляющих потоком газа.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B0" target="_blank" rel="noopener" title="Источник 5">[5]</a></p>
+
+          <h3>Морская добыча</h3>
+          <p>На шельфе работают <strong>морские платформы</strong> — стационарные, полупогружные или гравитационные. Например, на месторождении «Приразломное» в Печорском море установлена платформа «Моликпак», способная выдержать арктические льды. Для глубоководных месторождений (Каспий, шельф Африки) применяются плавучие системы FPSO, где добыча, хранение и отгрузка нефти и газа совмещены на одном судне.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B0" target="_blank" rel="noopener" title="Источник 5">[5]</a></p>
+
+          <h3>Гидравлический разрыв пласта</h3>
+          <p>Для извлечения <strong>сланцевого газа</strong> и низкопроницаемых коллекторов применяется гидроразрыв пласта (ГРП): в скважину под давлением до 100 МПа закачивают смесь воды, песка и химических добавок. В пласте образуются микротрещины, удерживаемые песком, по которым газ поступает к стволу. Именно эта технология сделала США крупнейшим производителем газа в мире.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B0" target="_blank" rel="noopener" title="Источник 5">[5]</a></p>
+
+          <h3>Подготовка газа на месторождении</h3>
+          <p>Сырой газ из скважины содержит влагу, конденсат, механические примеси и иногда сероводород. Прежде чем подать его в магистральный трубопровод, газ проходит <strong>установки комплексной подготовки</strong> (УКПГ):<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+          <ul>
+            <li><strong>Сепарация</strong> — отделение жидкой фазы и твёрдых частиц;</li>
+            <li><strong>Осушка</strong> — удаление паров воды абсорбцией гликоля;</li>
+            <li><strong>Очистка от H₂S и CO₂</strong> — аминовая очистка, сера улавливается как товарный продукт;</li>
+            <li><strong>Компримирование</strong> — повышение давления до 5,5–7,5 МПа для подачи в магистраль.</li>
+          </ul>
+          <p>Только после этого «товарный» газ соответствует ГОСТ 5542 и может быть отправлен потребителю.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3b557a" stop-opacity="0.6"/>
+                <stop offset="100%" stop-color="#0f2547" stop-opacity="0.9"/>
+              </linearGradient>
+            </defs>
+            <!-- небо -->
+            <rect x="0" y="0" width="300" height="120" fill="transparent"/>
+            <!-- линия земли -->
+            <line x1="0" y1="120" x2="300" y2="120" stroke="#7dd3fc" stroke-width="2" opacity="0.4"/>
+            <!-- земля -->
+            <rect x="0" y="120" width="300" height="200" fill="url(#ground)"/>
+            <!-- слои -->
+            <line x1="0" y1="160" x2="300" y2="160" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <line x1="0" y1="220" x2="300" y2="220" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <line x1="0" y1="280" x2="300" y2="280" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <!-- газовое месторождение -->
+            <g opacity="0.8">
+              <circle cx="150" cy="285" r="6" fill="#7dd3fc"/>
+              <circle cx="120" cy="290" r="4" fill="#7dd3fc"/>
+              <circle cx="180" cy="288" r="5" fill="#7dd3fc"/>
+              <circle cx="100" cy="295" r="3" fill="#7dd3fc"/>
+              <circle cx="200" cy="293" r="4" fill="#7dd3fc"/>
+            </g>
+            <!-- буровая вышка -->
+            <g stroke="#7dd3fc" stroke-width="2" fill="none" stroke-linecap="round">
+              <path d="M130 120 L150 30 L170 120 Z"/>
+              <path d="M138 90 L162 90 M134 110 L166 110 M142 70 L158 70 M146 50 L154 50"/>
+              <line x1="150" y1="30" x2="150" y2="18"/>
+              <rect x="138" y="18" width="24" height="5" fill="#7dd3fc"/>
+              <line x1="120" y1="120" x2="180" y2="120" stroke-width="3"/>
+              <!-- скважина -->
+              <line x1="150" y1="120" x2="150" y2="280" stroke-dasharray="4 4"/>
+              <rect x="146" y="120" width="8" height="160" fill="#1d9bf0" opacity="0.4"/>
+            </g>
+            <!-- горизонтальный ствол -->
+            <path d="M150 270 L 230 270" stroke="#1d9bf0" stroke-width="3" fill="none" opacity="0.6"/>
+            <text x="150" y="313" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Буровая скважина и продуктивный пласт</text>
+          </svg>
+          <div class="illustration__caption">Вертикальный ствол с горизонтальным окончанием в пласте</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">1–6 км</div><div class="fact__label">типичная глубина газовых скважин</div></div>
+        <div class="fact"><div class="fact__num">до 1 млн м³</div><div class="fact__label">суточная добыча одной скважины</div></div>
+        <div class="fact"><div class="fact__num">100 МПа</div><div class="fact__label">давление при гидроразрыве пласта</div></div>
+        <div class="fact"><div class="fact__num">5,5–7,5 МПа</div><div class="fact__label">рабочее давление магистральных газопроводов</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. ТРАНСПОРТ ============ -->
+<section class="section" id="transport">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">03</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 3 · Транспортировка</div>
+        <h2>Транспорт газа: трубопроводы и СПГ</h2>
+        <p class="section__lead">Газ доставляют потребителю двумя основными способами — по магистральным трубопроводам и в сжиженном виде танкерами-газовозами.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>После подготовки газ нужно доставить к потребителю, который может находиться за тысячи километров. Используются два принципиально разных способа: <strong>трубопроводный</strong> — для наземной доставки на средние и большие расстояния — и <strong>морской в сжиженном виде (СПГ)</strong>, когда трубу проложить невозможно или невыгодно.<a class="cite" href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener" title="Источник 6">[6]</a></p>
+
+          <h3>Магистральные газопроводы</h3>
+          <p>Магистральный газопровод — это труба большого диаметра (от 720 до 1420 мм), работающая под давлением 5,5–7,5 МПа. Длина таких систем достигает тысяч километров: например, газопровод «Сила Сибири» протянулся на 3 000 км от Якутии до Дальнего Востока, а исторический «Уренгой — Помары — Ужгород» — более 4 000 км.<a class="cite" href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener" title="Источник 6">[6]</a><a class="cite" href="https://www.gazprom.ru/projects/power-of-siberia" target="_blank" rel="noopener" title="Источник 8">[8]</a></p>
+
+          <p>Чтобы газ продолжал двигаться, его давление нужно поддерживать. Для этого через каждые 100–150 км вдоль трассы устанавливают <strong>компрессорные станции (КС)</strong> — комплексы газоперекачивающих агрегатов на базе газовых турбин. Топливом для турбин служит сам перекачиваемый газ (1–3 % от объёма транспортировки).<a class="cite" href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener" title="Источник 6">[6]</a></p>
+
+          <p>В России все магистральные газопроводы объединены в <strong>Единую систему газоснабжения (ЕСГ)</strong> — крупнейшую в мире газотранспортную систему общей протяжённостью более 180 000 км. ЕСГ позволяет перераспределять потоки газа между регионами и обеспечивать надёжность поставок.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%B3%D0%B0%D0%B7%D0%BE%D1%81%D0%BD%D0%B0%D0%B1%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 7">[7]</a></p>
+
+          <h3>Сжиженный природный газ (СПГ)</h3>
+          <p>При охлаждении до <strong>−162 °C</strong> газ переходит в жидкое состояние, и его объём уменьшается примерно в 600 раз. Это делает рентабельной морскую перевозку газа на любые расстояния. Сжиженный газ перевозят специализированные танкеры-газовозы с изолированными танками-сферами или мембранными ёмкостями.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%B6%D0%B8%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 9">[9]</a></p>
+
+          <p>На приёмном терминале СПГ регазифицируют — нагревают и переводят обратно в газообразное состояние, после чего подают в местную сеть. Крупнейшие экспортёры СПГ в мире — Катар, Австралия, США и Россия (проекты «Ямал СПГ», «Сахалин-2», «Арктик СПГ-2»). Российские заводы расположены в арктической зоне и используют уникальный Северный морской путь, который сокращает доставку в Азию до 15–20 дней против 35–40 через Суэцкий канал.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%B6%D0%B8%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 9">[9]</a><a class="cite" href="https://www.novatek.ru/ru/about/lng-projects/yamal-lng" target="_blank" rel="noopener" title="Источник 10">[10]</a></p>
+
+          <h3>Другие способы</h3>
+          <ul>
+            <li><strong>Компримированный газ (CNG)</strong> — газ под давлением 20–25 МПа в баллонах, для автотранспорта и небольших объёмов;</li>
+            <li><strong>Газгольдеры</strong> — для локального снабжения удалённых объектов;</li>
+            <li><strong>Трубопроводы под водой</strong> — например, «Голубой поток» и «Турецкий поток» по дну Чёрного моря.</li>
+          </ul>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- компрессорная станция -->
+            <g stroke="#7dd3fc" stroke-width="2" fill="none" stroke-linecap="round">
+              <rect x="40" y="120" width="60" height="50" fill="#122752" stroke-opacity="0.8"/>
+              <path d="M55 120 L55 100 L85 100 L85 120"/>
+              <circle cx="70" cy="145" r="14" fill="#1d9bf0" opacity="0.4"/>
+              <line x1="70" y1="131" x2="70" y2="159"/>
+              <line x1="56" y1="145" x2="84" y2="145"/>
+            </g>
+            <!-- труба входящая -->
+            <rect x="0" y="135" width="40" height="20" fill="#1d9bf0" opacity="0.7"/>
+            <!-- труба исходящая (длинная) -->
+            <rect x="100" y="135" width="200" height="20" fill="#1d9bf0" opacity="0.7"/>
+            <!-- пунктир-поток -->
+            <line x1="0" y1="145" x2="300" y2="145" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="6 6" opacity="0.7">
+              <animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.2s" repeatCount="indefinite"/>
+            </line>
+            <text x="70" y="190" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Компрессорная</text>
+            <text x="70" y="204" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">станция</text>
+            <!-- опоры трубопровода -->
+            <g stroke="#7dd3fc" stroke-opacity="0.5">
+              <line x1="130" y1="155" x2="130" y2="180"/>
+              <line x1="180" y1="155" x2="180" y2="180"/>
+              <line x1="230" y1="155" x2="230" y2="180"/>
+              <line x1="270" y1="155" x2="270" y2="180"/>
+            </g>
+            <!-- танкер СПГ внизу -->
+            <g transform="translate(0,230)">
+              <!-- волны -->
+              <path d="M0 30 Q 30 25 60 30 Q 90 35 120 30 Q 150 25 180 30 Q 210 35 240 30 Q 270 25 300 30 L 300 60 L 0 60 Z" fill="#1d9bf0" opacity="0.15"/>
+              <path d="M0 35 Q 30 30 60 35 Q 90 40 120 35 Q 150 30 180 35 Q 210 40 240 35 Q 270 30 300 35" stroke="#7dd3fc" stroke-width="1" fill="none" opacity="0.4"/>
+              <!-- корпус -->
+              <path d="M50 25 L250 25 L240 50 L60 50 Z" fill="#7dd3fc" opacity="0.85"/>
+              <!-- сферические танки -->
+              <circle cx="90" cy="15" r="14" fill="#1d9bf0"/>
+              <circle cx="130" cy="15" r="14" fill="#1d9bf0"/>
+              <circle cx="170" cy="15" r="14" fill="#1d9bf0"/>
+              <circle cx="210" cy="15" r="14" fill="#1d9bf0"/>
+              <!-- надстройка -->
+              <rect x="225" y="5" width="18" height="20" fill="#122752"/>
+            </g>
+            <text x="150" y="313" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Газопровод и танкер-газовоз СПГ</text>
+          </svg>
+          <div class="illustration__caption">Два способа транспортировки газа на дальние расстояния</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">1420 мм</div><div class="fact__label">максимальный диаметр магистральных газопроводов</div></div>
+        <div class="fact"><div class="fact__num">180 000+ км</div><div class="fact__label">протяжённость ЕСГ России</div></div>
+        <div class="fact"><div class="fact__num">−162 °C</div><div class="fact__label">температура сжижения природного газа</div></div>
+        <div class="fact"><div class="fact__num">~600 раз</div><div class="fact__label">во сколько уменьшается объём газа при сжижении</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ХРАНЕНИЕ ============ -->
+<section class="section" id="storage">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">04</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 4 · Хранение</div>
+        <h2>Подземные хранилища газа</h2>
+        <p class="section__lead">Как сбалансировать неравномерное потребление: летом закачиваем, зимой отбираем. Роль ПХГ в энергобезопасности.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>Потребление газа крайне неравномерно: зимой оно вырастает в несколько раз из-за отопления, летом — падает до минимума. Добычу же и транспорт выгоднее держать на постоянном уровне. Разрыв между ровной подачей и пиковым спросом закрывают <strong>подземные хранилища газа (ПХГ)</strong> — своего рода «аккумуляторы» голубого топлива.<a class="cite" href="https://www.gazprom.ru/about/production/underground-storage" target="_blank" rel="noopener" title="Источник 11">[11]</a></p>
+
+          <h3>Виды ПХГ</h3>
+          <ul>
+            <li><strong>В истощённых газовых и нефтяных месторождениях</strong> — самый распространённый и дешёвый тип. Использует уже готовую геологическую ловушку с непроницаемой кровлей. Содержит наибольшие объёмы, но не подходит для быстрых отборов.</li>
+            <li><strong>В водоносных пластах</strong> — создаются там, где нет истощённых месторождений. Газ закачивают в пористую породу, вытесняя воду; требует тщательной геологии.</li>
+            <li><strong>В соляных куполах</strong> — в камерах, вымытых водой в толще каменной соли. Обладают высокой герметичностью и скоростью отбора, идеальны для пикового регулирования.</li>
+            <li><strong>Ледяные хранилища (в мерзлоте)</strong> — перспективная технология для Арктики, газ хранится в виде гидратов.</li>
+          </ul>
+
+          <h3>Как работает ПХГ</h3>
+          <p>Летом, когда спрос падает, излишки газа из магистрали закачивают компрессорами в пласт под давлением, превышающим пластовое. Зимой, в период пикового спроса, краны открывают, и газ под собственным давлением выходит обратно, проходит установку осушки и подаётся в магистраль. Цикл повторяется ежегодно.<a class="cite" href="https://www.gazprom.ru/about/production/underground-storage" target="_blank" rel="noopener" title="Источник 11">[11]</a></p>
+
+          <h3>Роль в энергобезопасности</h3>
+          <p>ПХГ выполняют три ключевые функции:</p>
+          <ul>
+            <li><strong>Сезонное регулирование</strong> — компенсируют разницу летнего и зимнего потребления;</li>
+            <li><strong>Пиковое регулирование</strong> — поддерживают давление в сети в суровые морозы, когда суточный отбор вырастает в 1,5–2 раза;</li>
+            <li><strong>Страховой резерв</strong> — обеспечивают поставки при авариях на месторождениях или трубопроводах.</li>
+          </ul>
+
+          <p>В России эксплуатируется <strong>более 25 ПХГ</strong>, крупнейшие из которых — Ингушское, Пунгинское, Касимовское, Невское и Совхозное. Их суммарный активный объём превышает 70 млрд м³, а максимальный суточный отбор в пике достигает 700 млн м³. В Европе, где собственная добыча невелика, ПХГ играют ещё более важную роль — их заполняемость к зиме отслеживается на государственном уровне как индикатор готовности к отопительному сезону.<a class="cite" href="https://www.gazprom.ru/about/production/underground-storage" target="_blank" rel="noopener" title="Источник 11">[11]</a></p>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3b557a" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#0f2547" stop-opacity="0.85"/>
+              </linearGradient>
+            </defs>
+            <!-- небо/поверхность -->
+            <line x1="0" y1="60" x2="300" y2="60" stroke="#7dd3fc" stroke-width="2" opacity="0.4"/>
+            <rect x="0" y="60" width="300" height="260" fill="url(#rock)"/>
+            <!-- слои породы -->
+            <line x1="0" y1="100" x2="300" y2="100" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <line x1="0" y1="160" x2="300" y2="160" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <line x1="0" y1="260" x2="300" y2="260" stroke="#7dd3fc" stroke-opacity="0.15"/>
+            <!-- газовая полость -->
+            <ellipse cx="150" cy="210" rx="100" ry="35" fill="#1d9bf0" opacity="0.35"/>
+            <ellipse cx="150" cy="210" rx="100" ry="35" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+            <!-- пузырьки газа -->
+            <g opacity="0.8">
+              <circle cx="110" cy="200" r="5" fill="#7dd3fc"/>
+              <circle cx="150" cy="195" r="6" fill="#7dd3fc"/>
+              <circle cx="190" cy="202" r="4" fill="#7dd3fc"/>
+              <circle cx="130" cy="220" r="4" fill="#7dd3fc"/>
+              <circle cx="170" cy="222" r="5" fill="#7dd3fc"/>
+            </g>
+            <!-- скважина -->
+            <line x1="150" y1="60" x2="150" y2="210" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="5 4"/>
+            <rect x="144" y="60" width="12" height="150" fill="#1d9bf0" opacity="0.25"/>
+            <!-- фонтанная арматура на поверхности -->
+            <rect x="135" y="40" width="30" height="20" fill="#7dd3fc" opacity="0.8"/>
+            <rect x="142" y="30" width="16" height="10" fill="#1d9bf0"/>
+            <!-- стрелки закачки/отбора -->
+            <g stroke="#ffb347" stroke-width="2" fill="none">
+              <path d="M150 70 L150 90" marker-end="url(#arrowDown)"/>
+              <path d="M165 200 L165 180" marker-end="url(#arrowUp)"/>
+            </g>
+            <defs>
+              <marker id="arrowDown" markerWidth="8" markerHeight="8" refX="4" refY="7" orient="auto">
+                <path d="M0,0 L8,0 L4,7 Z" fill="#ffb347"/>
+              </marker>
+              <marker id="arrowUp" markerWidth="8" markerHeight="8" refX="4" refY="1" orient="auto">
+                <path d="M0,8 L8,8 L4,1 Z" fill="#ffb347"/>
+              </marker>
+            </defs>
+            <text x="70" y="80" fill="#ffb347" font-size="10" font-family="sans-serif">закачка</text>
+            <text x="180" y="180" fill="#ffb347" font-size="10" font-family="sans-serif">отбор</text>
+            <text x="150" y="313" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Подземное хранилище газа в пористой породе</text>
+          </svg>
+          <div class="illustration__caption">Газ закачивают летом и отбирают зимой через те же скважины</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">25+</div><div class="fact__label">действующих ПХГ в России</div></div>
+        <div class="fact"><div class="fact__num">~70 млрд м³</div><div class="fact__label">суммарный активный объём ПХГ РФ</div></div>
+        <div class="fact"><div class="fact__num">700 млн м³/сут</div><div class="fact__label">максимальный суточный отбор в пике</div></div>
+        <div class="fact"><div class="fact__num">4 типа</div><div class="fact__label">ПХГ по геологии: истощённые, водоносные, соляные, ледяные</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. РАСПРЕДЕЛЕНИЕ ============ -->
+<section class="section" id="distribution">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">05</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 5 · Распределение</div>
+        <h2>От магистрали до вашей кухни</h2>
+        <p class="section__lead">Газораспределительные станции, одоризация, городские сети и последний метр до плиты.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>Из магистрального газопровода газ под давлением 5,5–7,5 МПа поступает к <strong>газораспределительным станциям (ГРС)</strong> — последним объектам магистральной сети перед городом. Здесь давление снижается до значений, безопасных для городских сетей (обычно 0,3–1,2 МПа), и происходит одоризация.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <h3>Одоризация — зачем газ «пахнет»</h3>
+          <p>Природный газ не имеет запаха, что делает его утечки невидимыми и крайне опасными. На ГРС в газ добавляют <strong>одорант</strong> — смесь меркаптанов (преимущественно этилмеркаптана) в концентрации 16–30 мг на кубометр. Благодаря этому газ можно почувствовать уже при концентрации 1 % в воздухе — значительно ниже нижнего предела взрываемости (5 %). Характерный «запах газа» — это и есть запах одоранта, а не самого метана.<a class="cite" href="https://neftegaz.ru/tech-library/transportirovka-i-khranenie/556397-odorizatsiya-gaza-" target="_blank" rel="noopener" title="Источник 12">[12]</a></p>
+
+          <h3>Городские газовые сети</h3>
+          <p>Дальше газ направляется в <strong>газораспределительные пункты (ГРП)</strong>, где давление ступенчато снижается:<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+          <ul>
+            <li><strong>Высокое давление</strong> (1,2–0,3 МПа) — питает крупные промышленные предприятия и ТЭЦ;</li>
+            <li><strong>Среднее давление</strong> (0,3–0,1 МПа) — подаётся в квартальные сети;</li>
+            <li><strong>Низкое давление</strong> (до 5 кПа) — доводится до жилых домов и квартир.</li>
+          </ul>
+
+          <p>На каждом уровне стоят <strong>регуляторы давления</strong> и <strong>предохранительно-запорные клапаны</strong>, которые автоматически перекрывают подачу при превышении или падении давления. Это защищает внутриквартирные трубы от опасного выброса.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <h3>Подключение дома и квартиры</h3>
+          <p>От уличного газопровода к дому идёт <strong>вводной газопровод</strong>, который заканчивается в подъезде или в специальном шкафу. Здесь устанавливают общедомовой счётчик и запорную арматуру. По стояку газ поднимается на этажи, в квартирах через газовый счётчик поступает к плите, газовой колонке или котлу. Все работы выполняют только сертифицированные специалисты с регистрацией в Реестре лиц, осуществляющих деятельность по техническому обслуживанию и ремонту ВДГО и ВКГО.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <h3>Учёт и автоматизация</h3>
+          <p>Современные системы учёта — это <strong>«умные счётчики»</strong> с дистанционной передачей показаний и автоматическим отключением при аварии. Внедряются системы телеметрии, которые отслеживают давление и расход газа в реальном времени во всей городской сети. Это снижает потери и ускоряет реакцию на инциденты.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <p>В России общая протяжённость <strong>газораспределительных сетей</strong> превышает 800 000 км, а уровень газификации страны достиг 74 %, при этом в городах — около 75 %, в сельской местности — около 66 %. Программы социальной газификации (догазификации) продолжают расширять доступ к сетевому газу в регионах.<a class="cite" href="https://rg.ru/2024/05/13/novak-rossiia-dostigla-urovnia-gazifikacii-v-74.html" target="_blank" rel="noopener" title="Источник 14">[14]</a></p>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- магистральный газопровод -->
+            <rect x="0" y="50" width="80" height="14" fill="#1d9bf0" opacity="0.7"/>
+            <text x="40" y="42" text-anchor="middle" fill="#9fb3d8" font-size="10" font-family="sans-serif">магистраль</text>
+            <!-- ГРС -->
+            <rect x="80" y="40" width="55" height="35" fill="#7dd3fc" opacity="0.85"/>
+            <text x="107" y="62" text-anchor="middle" fill="#0f2547" font-size="11" font-weight="700" font-family="sans-serif">ГРС</text>
+            <!-- среднее давление -->
+            <rect x="135" y="50" width="50" height="14" fill="#1d9bf0" opacity="0.6"/>
+            <!-- ГРП -->
+            <rect x="185" y="40" width="50" height="35" fill="#7dd3fc" opacity="0.7"/>
+            <text x="210" y="62" text-anchor="middle" fill="#0f2547" font-size="11" font-weight="700" font-family="sans-serif">ГРП</text>
+            <!-- низкое давление - в дом -->
+            <path d="M235 57 L 260 57 L 260 100" stroke="#1d9bf0" stroke-width="6" fill="none" opacity="0.6"/>
+            <!-- дом -->
+            <g transform="translate(220,100)">
+              <rect x="0" y="20" width="80" height="100" fill="#122752" stroke="#7dd3fc" stroke-width="1.5"/>
+              <path d="M-5 20 L40 -10 L85 20 Z" fill="#1d9bf0" opacity="0.6"/>
+              <!-- окна -->
+              <rect x="10" y="40" width="20" height="20" fill="#ffd166" opacity="0.7"/>
+              <rect x="50" y="40" width="20" height="20" fill="#ffd166" opacity="0.7"/>
+              <rect x="10" y="75" width="20" height="20" fill="#ffd166" opacity="0.7"/>
+              <!-- труба в квартиру -->
+              <line x1="40" y1="20" x2="40" y2="50" stroke="#ff7a18" stroke-width="3"/>
+              <!-- плита с пламенем -->
+              <rect x="50" y="80" width="22" height="22" fill="#7dd3fc" opacity="0.85"/>
+              <path d="M61 80 C57 75 62 70 60 65 C63 70 64 75 62 78 C64 75 65 73 65 70 C66 76 64 80 61 80 Z" fill="#ff7a18"/>
+            </g>
+            <text x="150" y="245" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Городская газовая сеть: ГРС → ГРП → дом</text>
+            <!-- подписи давления -->
+            <text x="160" y="80" text-anchor="middle" fill="#ffb347" font-size="9" font-family="sans-serif">0,3–1,2 МПа</text>
+            <text x="260" y="100" fill="#ffb347" font-size="9" font-family="sans-serif">до 5 кПа</text>
+            <text x="150" y="313" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Путь газа от магистрали до плиты</text>
+          </svg>
+          <div class="illustration__caption">Ступенчатое снижение давления от магистрали к квартире</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">16–30 мг/м³</div><div class="fact__label">норма одоранта (этилмеркаптана) в сетевом газе</div></div>
+        <div class="fact"><div class="fact__num">3 уровня</div><div class="fact__label">давления в городских сетях: высокое, среднее, низкое</div></div>
+        <div class="fact"><div class="fact__num">800 000+ км</div><div class="fact__label">протяжённость газораспределительных сетей РФ</div></div>
+        <div class="fact"><div class="fact__num">~74%</div><div class="fact__label">уровень газификации России</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. БЕЗОПАСНОСТЬ ============ -->
+<section class="section" id="safety">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">06</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 6 · Безопасность</div>
+        <h2>Безопасность газоснабжения</h2>
+        <p class="section__lead">Многоуровневая защита: от автоматических клапанов на ГРП до датчиков утечки и правил эксплуатации дома.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>Природный газ одновременно удобен и опасен: смесь метана с воздухом взрывоопасна при концентрации 5–15 %, а при неполном сгорании образуется угарный газ — безцветный и смертельно ядовитый. Поэтому газовая отрасль строится как <strong>многоуровневая система защиты</strong>, охватывающая все этапы — от скважины до плиты.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+          <h3>Защита на магистральном уровне</h3>
+          <p>Газопроводы оборудованы системами автоматического контроля давления и расхода. При разрыве трубы или резком падении давления <strong>автоматика линей кранов</strong> перекрывает участок, изолируя аварию. Линейная телеметрия передаёт данные в диспетчерские центры 24/7. По трассам газопроводов работают patrol-бригады и авиалёты, использующие лазерные газоанализаторы для обнаружения метана.<a class="cite" href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener" title="Источник 6">[6]</a></p>
+
+          <h3>Защита в городской сети</h3>
+          <ul>
+            <li><strong>Предохранительно-запорные клапаны (ПЗК)</strong> на ГРП перекрывают подачу при выходе давления за рамки допуска;</li>
+            <li><strong>Регуляторы давления</strong> «после себя» поддерживают заданный режим;</li>
+            <li><strong>Гидравлические затворы и предохранительные сбросные свечи</strong> стравливают избыточное давление безопасно;</li>
+            <li><strong>Сигнализаторы загазованности</strong> в котельных и ГРП отключают оборудование при появлении метана.</li>
+          </ul>
+
+          <h3>Защита в квартире</h3>
+          <p>Внутреннее газовое оборудование (плиты, колонки, котлы) должно устанавливаться и обслуживаться только <strong>сертифицированными специалистами</strong>. Самостоятельное подключение, перенос или замена газового оборудования незаконны и создают прямую угрозу жизни. Регулярное техобслуживание проводится <strong>не реже одного раза в год</strong>.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <p>В современных квартирах рекомендуется устанавливать <strong>бытовые сигнализаторы газа</strong> — на метан (CH₄) и угарный газ (CO). Они подают громкий сигнал и могут автоматически перекрывать подачу газа электромагнитным клапаном. В помещениях с газовыми колонками обязательно приточно-вытяжная вентиляция и отдельный дымоход — без них эксплуатация запрещена.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+
+          <h3>Правила пользования газом</h3>
+          <ul>
+            <li>Не оставляйте работающую плиту без присмотра;</li>
+            <li>Не используйте газовую плиту для отопления помещения;</li>
+            <li>Не загораживайте вентиляционные каналы и дымоходы;</li>
+            <li>При появлении запаха газа — не включайте электроприборы и открытое пламя, откройте окна, перекройте кран и вызовите аварийную службу;</li>
+            <li>Своевременно заключайте договор на техническое обслуживание ВДГО/ВКГО.</li>
+          </ul>
+
+          <p><strong>Аварийная газовая служба — 104</strong> (с мобильного — 112). Вызов бесплатный и круглосуточный. При любом подозрении на утечку лучше перестраховаться и вызвать специалиста: счёт идёт на минуты.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener" title="Источник 13">[13]</a></p>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- датчик газа на стене -->
+            <rect x="80" y="40" width="140" height="100" rx="14" fill="#122752" stroke="#7dd3fc" stroke-width="2"/>
+            <circle cx="150" cy="80" r="22" fill="#1d9bf0" opacity="0.3"/>
+            <circle cx="150" cy="80" r="14" fill="#34d399"/>
+            <text x="150" y="86" text-anchor="middle" fill="#0a1530" font-size="16" font-weight="800" font-family="sans-serif">OK</text>
+            <text x="150" y="120" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Сигнализатор CH₄ / CO</text>
+            <!-- волны обнаружения -->
+            <g stroke="#7dd3fc" stroke-width="1.5" fill="none" opacity="0.6">
+              <path d="M120 80 A 18 18 0 0 1 120 80" />
+              <path d="M115 70 Q 100 80 115 90"/>
+              <path d="M108 65 Q 88 80 108 95"/>
+              <path d="M180 80 A 18 18 0 0 1 180 80" />
+              <path d="M185 70 Q 200 80 185 90"/>
+              <path d="M192 65 Q 212 80 192 95"/>
+            </g>
+            <!-- электромагнитный клапан -->
+            <g transform="translate(80,170)">
+              <rect x="0" y="0" width="140" height="50" rx="8" fill="#1d9bf0" opacity="0.85"/>
+              <circle cx="40" cy="25" r="14" fill="#122752" stroke="#7dd3fc" stroke-width="2"/>
+              <text x="40" y="30" text-anchor="middle" fill="#7dd3fc" font-size="14" font-weight="700" font-family="sans-serif">✓</text>
+              <text x="90" y="30" fill="#fff" font-size="11" font-family="sans-serif">Клапан-отсекатель</text>
+            </g>
+            <!-- труба перекрыта -->
+            <rect x="80" y="240" width="140" height="14" fill="#7dd3fc" opacity="0.6"/>
+            <line x1="100" y1="247" x2="200" y2="247" stroke="#ff7a18" stroke-width="4" stroke-dasharray="6 6"/>
+            <text x="150" y="280" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Подача автоматически перекрыта</text>
+            <text x="150" y="305" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Аварийная служба — 104</text>
+          </svg>
+          <div class="illustration__caption">Сигнализатор газа + электромагнитный клапан-отсекатель</div>
+        </aside>
+      </div>
+
+      <div class="cards reveal" data-d="2">
+        <div class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7v6c0 5 4 9 10 9s10-4 10-9V7l-10-5z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h4>Одоризация</h4>
+          <p>Газ чувствуются уже при 1 % концентрации — в 5 раз ниже нижнего предела взрываемости.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h4>Регулярное ТО</h4>
+          <p>Техобслуживание ВДГО и ВКГО проводится не реже одного раза в год сертифицированной организацией.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h4>Аварийная служба 104</h4>
+          <p>Бесплатный круглосуточный номер газовой службы. С мобильного — 112.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+          <h4>Вентиляция</h4>
+          <p>Приточно-вытяжная вентиляция и отдельный дымоход обязательны для газовых колонок и котлов.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. ЭКОЛОГИЯ ============ -->
+<section class="section" id="ecology">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">07</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 7 · Экология</div>
+        <h2>Газ и окружающая среда</h2>
+        <p class="section__lead">Самый чистый вид ископаемого топлива — но с серьёзными экологическими вызовами: метан, факелы, углеродный след.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content__cols">
+        <div class="reveal">
+          <p>Из всех ископаемых топлив природный газ — <strong>самый экологичный</strong>. При сжигании 1 м³ газа выделяется около 2 кг CO₂ — примерно вдвое меньше, чем у угля, и на 25–30 % меньше, чем у мазута. Кроме того, у газа практически нет выбросов серы и золы, а оксиды азота можно минимизировать современными горелочными устройствами. Поэтому замена угля на газ в энергетике — один из самых быстрых путей снижения углеродоёмкости экономики.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+          <h3>Проблема метана</h3>
+          <p>Однако у газа есть «обратная сторона»: <strong>метан</strong> — мощный парниковый газ, его потенциал глобального потепления за 100 лет примерно в 28 раз выше, чем у CO₂. Поэтому даже небольшие утечки метана на этапах добычи, транспорта и распределения способны свести на нет климатическое преимущество газа. Именно поэтому отрасль всё больше внимания уделяет <strong>программам LDAR</strong> (Leak Detection and Repair) — систематическому выявлению и устранению утечек с помощью оптических и лазерных газоанализаторов, спутникового мониторинга и беспилотников.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+          <h3>Факельное сжигание и сжигание попутного газа</h3>
+          <p>При добыче нефти попутный нефтяной газ (ПНГ) часто сжигался на факелах — это и потеря ресурса, и выбросы CO₂ и сажи. В России действует норматив обязательного использования ПНГ на уровне 95 %; за его превышение предусмотрены повышенные штрафы. Современные проекты строят компрессорные станции и мини-СПГ-заводы прямо на месторождениях, чтобы утилизировать ПНГ.<a class="cite" href="https://www.gazprom.ru/about/production/underground-storage" target="_blank" rel="noopener" title="Источник 11">[11]</a></p>
+
+          <h3>Энергоэффективность и новые технологии</h3>
+          <ul>
+            <li><strong>Парогазовые установки (ПГУ)</strong> — совместная работа газовой и паровой турбин, КПД до 62 % против 38–40 % у обычных ТЭС;</li>
+            <li><strong>Когенерация</strong> — совместная выработка электричества и тепла, общий КПД до 90 %;</li>
+            <li><strong>CCUS (Carbon Capture, Utilization and Storage)</strong> — улавливание и хранение CO₂ из отходящих газов;</li>
+            <li><strong>«Зелёный» и «голубой» водород</strong> — водород, получаемый из газа с улавливанием углерода, как перспективное безуглеродное топливо;</li>
+            <li><strong>Биометан</strong> — газ из биомассы и свалок, полностью совместимый с существующими сетями.</li>
+          </ul>
+
+          <h3>Газ и возобновляемые источники</h3>
+          <p>Солнечная и ветровая энергетика неравномерны по своей природе, и газовые электростанции выступают в роли <strong>манёвренного резерва</strong>, быстро компенсируя провалы в выработке ВИЭ. ПГУ на газе способны выходить на полную мощность за 20–30 минут, тогда как угольные блоки требуют часов. В этом смысле газ и ВИЭ — не конкуренты, а партнёры в энергопереходе.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BE%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0" target="_blank" rel="noopener" title="Источник 15">[15]</a></p>
+
+          <h3>Российский климатический контекст</h3>
+          <p>Россия поставила цель достичь <strong>углеродной нейтральности к 2060 году</strong>. Газ рассматривается как «мост» между ископаемой и возобновляемой энергетикой, а проекты по водороду, СПГ, биометану и улавливанию CO₂ включены в стратегию низкоуглеродного развития. Параллельно расширяется экологический мониторинг месторождений — особенно в Арктике, где требования к сохранению экосистем максимальны.<a class="cite" href="http://government.ru/docs/43708" target="_blank" rel="noopener" title="Источник 17">[17]</a></p>
+        </div>
+        <aside class="illustration reveal" data-d="1">
+          <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- солнце -->
+            <g transform="translate(60,60)">
+              <circle r="22" fill="#ffd166"/>
+              <g stroke="#ffd166" stroke-width="2.5" stroke-linecap="round">
+                <line x1="0" y1="-32" x2="0" y2="-38"/>
+                <line x1="22" y1="-22" x2="26" y2="-26"/>
+                <line x1="32" y1="0" x2="38" y2="0"/>
+                <line x1="22" y1="22" x2="26" y2="26"/>
+                <line x1="-22" y1="-22" x2="-26" y2="-26"/>
+                <line x1="-32" y1="0" x2="-38" y2="0"/>
+              </g>
+            </g>
+            <!-- ветряк -->
+            <g transform="translate(230,80)">
+              <line x1="0" y1="0" x2="0" y2="50" stroke="#7dd3fc" stroke-width="3"/>
+              <g stroke="#7dd3fc" stroke-width="3" fill="none">
+                <line x1="0" y1="0" x2="0" y2="-22"/>
+                <line x1="0" y1="0" x2="19" y2="11"/>
+                <line x1="0" y1="0" x2="-19" y2="11"/>
+                <circle cx="0" cy="0" r="3" fill="#7dd3fc"/>
+              </g>
+            </g>
+            <!-- электростанция ПГУ -->
+            <g transform="translate(80,150)">
+              <rect x="0" y="0" width="140" height="80" fill="#122752" stroke="#7dd3fc" stroke-width="2"/>
+              <!-- трубы -->
+              <rect x="20" y="-30" width="14" height="30" fill="#7dd3fc" opacity="0.6"/>
+              <rect x="50" y="-25" width="14" height="25" fill="#7dd3fc" opacity="0.6"/>
+              <!-- лого пламени -->
+              <path d="M85 50 C 78 38 88 28 85 18 C 92 28 95 38 92 48 C 96 40 98 36 98 30 C 102 45 95 55 85 55 Z" fill="#ff7a18"/>
+              <text x="70" y="72" text-anchor="middle" fill="#9fb3d8" font-size="10" font-family="sans-serif">ПГУ КПД 62%</text>
+            </g>
+            <!-- CO2 сравнение -->
+            <g transform="translate(0,250)">
+              <!-- уголь -->
+              <rect x="40" y="0" width="60" height="30" fill="#3b557a"/>
+              <text x="70" y="20" text-anchor="middle" fill="#fff" font-size="11" font-family="sans-serif">Уголь</text>
+              <text x="70" y="45" text-anchor="middle" fill="#f87171" font-size="13" font-weight="700" font-family="sans-serif">100% CO₂</text>
+              <!-- мазут -->
+              <rect x="120" y="0" width="60" height="30" fill="#3b557a" opacity="0.8"/>
+              <text x="150" y="20" text-anchor="middle" fill="#fff" font-size="11" font-family="sans-serif">Мазут</text>
+              <text x="150" y="45" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700" font-family="sans-serif">~75% CO₂</text>
+              <!-- газ -->
+              <rect x="200" y="0" width="60" height="30" fill="#3b557a" opacity="0.6"/>
+              <text x="230" y="20" text-anchor="middle" fill="#fff" font-size="11" font-family="sans-serif">Газ</text>
+              <text x="230" y="45" text-anchor="middle" fill="#34d399" font-size="13" font-weight="700" font-family="sans-serif">~50% CO₂</text>
+            </g>
+            <text x="150" y="313" text-anchor="middle" fill="#9fb3d8" font-size="11" font-family="sans-serif">Газ — самый чистый вид ископаемого топлива</text>
+          </svg>
+          <div class="illustration__caption">Сравнение выбросов CO₂ при сжигании ископаемых топлив</div>
+        </aside>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">~50%</div><div class="fact__label">меньше CO₂, чем при сжигании угля</div></div>
+        <div class="fact"><div class="fact__num">×28</div><div class="fact__label">парниковый потенциал метана выше CO₂ (за 100 лет)</div></div>
+        <div class="fact"><div class="fact__num">95%</div><div class="fact__label">норматив утилизации попутного газа в РФ</div></div>
+        <div class="fact"><div class="fact__num">до 62%</div><div class="fact__label">КПД современных парогазовых установок</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. ВЫВОДЫ ============ -->
+<section class="section conclusion" id="conclusion">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__num">08</div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Раздел 8 · Итоги</div>
+        <h2>Выводы и значение отрасли</h2>
+        <p class="section__lead">Краткое резюме всего пути газа и роль отрасли в современной энергетике.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="conclusion__box reveal">
+        <p>Природный газ проходит <strong>длинный и сложный путь</strong> от месторождения до газовой плиты на кухне. Этот путь включает геологоразведку, бурение скважин глубиной в километры, подготовку и очистку газа, магистральный транспорт по трубам диаметром до 1,4 метра или морскую перевозку в сжиженном виде при −162 °C, хранение в подземных резервуарах, ступенчатое снижение давления в городских сетях и, наконец, подачу в квартиры — всё с многоуровневой системой безопасности и экологического контроля.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+
+        <h3>Ключевые выводы</h3>
+        <ul>
+          <li><strong>Газ — один из столпов мировой энергетики.</strong> Около четверти всей потребляемой энергии в мире обеспечивается природным газом, а в России его доля в топливно-энергетическом балансе превышает 50 %.</li>
+          <li><strong>Россия — мировой лидер</strong> по разведанным запасам (около 25 % мировых) и один из крупнейших экспортёров газа, обладает крупнейшей в мире Единой системой газоснабжения.</li>
+          <li><strong>Безопасность — системный приоритет.</strong> Многоуровневая защита — от одорации и ПЗК до аварийных служб и сигнализаторов — делает газоснабжение в массовой эксплуатации значительно безопаснее, чем могло бы быть при отсутствии регуляторов.</li>
+          <li><strong>Экологическое преимущество</strong> над углём и нефтью сочетается с серьёзным вызовом — выбросами метана. Программы LDAR, улавливание CO₂ и переход к водороду — главные направления снижения климатического следа отрасли.</li>
+          <li><strong>Газ и ВИЭ — союзники</strong>, а не конкуренты. Манёвренные газовые станции компенсируют нестабильность солнца и ветра и обеспечивают надёжность энергосистемы в энергопереходе.</li>
+        </ul>
+
+        <h3>Перспективы</h3>
+        <p>В ближайшие десятилетия природный газ сохранит роль ключевого энергоресурса. Развитие отрасли пойдёт по нескольким направлениям: рост рынка СПГ и появление новых экспортёров, декарбонизация за счёт CCUS и водорода, цифровизация трубопроводной инфраструктуры, расширение программ социальной газификации. Для России это означает модернизацию существующих месторождений, освоение арктического шельфа, развитие СПГ-проектов и подготовку инфраструктуры к водородной экономике.<a class="cite" href="https://www.iea.org/energy-system/fossil-fuels/natural-gas" target="_blank" rel="noopener" title="Источник 16">[16]</a></p>
+
+        <p>Понимание того, какой путь проходит газ от скважины до нашей кухни, помогает осознать ценность этого ресурса, масштаб инфраструктуры и ответственность — как производителей, так и потребителей — за его безопасное и эффективное использование.<a class="cite" href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener" title="Источник 1">[1]</a></p>
+      </div>
+
+      <div class="facts reveal" data-d="2">
+        <div class="fact"><div class="fact__num">~25%</div><div class="fact__label">доля газа в мировом энергобалансе</div></div>
+        <div class="fact"><div class="fact__num">>50%</div><div class="fact__label">доля газа в ТЭК России</div></div>
+        <div class="fact"><div class="fact__num">180 000+ км</div><div class="fact__label">протяжённость Единой системы газоснабжения</div></div>
+        <div class="fact"><div class="fact__num">2060</div><div class="fact__label">целевой год углеродной нейтральности России</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ИСТОЧНИКИ ============ -->
+<section class="section" id="sources">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <div class="section__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <div class="section__title-block">
+        <div class="section__eyebrow">Библиография</div>
+        <h2>Источники</h2>
+        <p class="section__lead">Все сноски [N] в тексте кликабельны и ведут на указанные ниже электронные источники. Ссылки открываются в новой вкладке.</p>
+      </div>
+    </div>
+    <div class="refs reveal" data-d="1">
+      <ol class="refs__list">
+        <li>Природный газ — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Природный_газ</a></li>
+        <li>Метан — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BD" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Метан</a></li>
+        <li>Уренгойское газовое месторождение — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D0%B5%D0%BD%D0%B3%D0%BE%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5_%D0%BC%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Уренгойское_газовое_месторождение</a></li>
+        <li>Уренгойское месторождение — ПАО «Газпром». <a href="https://www.gazprom.ru/projects/urengoyskoye" target="_blank" rel="noopener">gazprom.ru/projects/urengoyskoye</a></li>
+        <li>Гидравлический разрыв пласта — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B0" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Гидравлический_разрыв_пласта</a></li>
+        <li>Транспортировка газа — ПАО «Газпром». <a href="https://www.gazprom.ru/about/production/transportation" target="_blank" rel="noopener">gazprom.ru/about/production/transportation</a></li>
+        <li>Единая система газоснабжения — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%B3%D0%B0%D0%B7%D0%BE%D1%81%D0%BD%D0%B0%D0%B1%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Единая_система_газоснабжения</a></li>
+        <li>Газопровод «Сила Сибири» — ПАО «Газпром». <a href="https://www.gazprom.ru/projects/power-of-siberia" target="_blank" rel="noopener">gazprom.ru/projects/power-of-siberia</a></li>
+        <li>Сжиженный природный газ — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%A1%D0%B6%D0%B8%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B0%D0%B7" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Сжиженный_природный_газ</a></li>
+        <li>Проект «Ямал СПГ» — ПАО «НОВАТЭК». <a href="https://www.novatek.ru/ru/about/lng-projects/yamal-lng" target="_blank" rel="noopener">novatek.ru/ru/about/lng-projects/yamal-lng</a></li>
+        <li>Подземное хранение газа — ПАО «Газпром». <a href="https://www.gazprom.ru/about/production/underground-storage" target="_blank" rel="noopener">gazprom.ru/about/production/underground-storage</a></li>
+        <li>Одоризация газа — техническая библиотека Нефтегаз.ру. <a href="https://neftegaz.ru/tech-library/transportirovka-i-khranenie/556397-odorizatsiya-gaza-" target="_blank" rel="noopener">neftegaz.ru/.../odorizatsiya-gaza</a></li>
+        <li>Газораспределительная станция — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%BE%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Газораспределительная_станция</a></li>
+        <li>Новак: Россия достигла уровня газификации в 74 % — Российская газета, 13.05.2024. <a href="https://rg.ru/2024/05/13/novak-rossiia-dostigla-urovnia-gazifikacii-v-74.html" target="_blank" rel="noopener">rg.ru/2024/05/13/novak-rossiia-dostigla-urovnia-gazifikacii-v-74.html</a></li>
+        <li>Парогазовая установка — Википедия. <a href="https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BE%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0" target="_blank" rel="noopener">ru.wikipedia.org/wiki/Парогазовая_установка</a></li>
+        <li>Natural gas — International Energy Agency (IEA). <a href="https://www.iea.org/energy-system/fossil-fuels/natural-gas" target="_blank" rel="noopener">iea.org/energy-system/fossil-fuels/natural-gas</a></li>
+        <li>Стратегия низкоуглеродного развития России до 2060 года — Правительство РФ. <a href="http://government.ru/docs/43708" target="_blank" rel="noopener">government.ru/docs/43708</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ФУТЕР ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__title">Газ в баллончике: от добычи до кухни</div>
+    <p>Студенческий проект по теме энергетики и топливно-энергетического комплекса</p>
+    <p>Подробное описание полного пути природного газа — от месторождения до бытового потребителя</p>
+    <div class="footer__meta">
+      © Студенческий проект · Все цифры приведены по открытым данным отрасли · 2026
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
